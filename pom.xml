@@ -4,12 +4,11 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>iso2.testing.p1</groupId>
-  <artifactId>ISO2-2026-GrupoA01-Testing-P1</artifactId>
+  <artifactId>ISO2-2026-Grupo3C1.03-Testing-P1</artifactId>
   <version>1.0-SNAPSHOT</version>
 
-  <name>ISO2-2026-GrupoA01-Testing-P1</name>
-  <!-- FIXME change it to the project's website -->
-  <url>http://www.example.com</url>
+  <name>ISO2-2026-Grupo3C1.03-Testing-P1</name>
+  <url>https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P1</url>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
