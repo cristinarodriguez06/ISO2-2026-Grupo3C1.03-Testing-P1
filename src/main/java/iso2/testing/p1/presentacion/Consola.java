@@ -1,5 +1,4 @@
-
-package iso2.testing.p1;
+package iso2.testing.p1.presentacion;
 
 import java.util.Scanner;
 import java.time.LocalDateTime;
