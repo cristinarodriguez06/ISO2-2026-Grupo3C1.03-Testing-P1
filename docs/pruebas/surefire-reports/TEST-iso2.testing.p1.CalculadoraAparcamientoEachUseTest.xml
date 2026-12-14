@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.392" tests="34" errors="0" skipped="0" failures="0">
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[1]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.04" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[2]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.005" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[3]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.004" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[4]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.004" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[5]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[6]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[7]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[8]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.004" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[9]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.002" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[10]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[11]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[12]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[13]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[14]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.002" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[15]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[16]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[17]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[18]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.002" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[19]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.002" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[20]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[21]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.002" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[22]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[23]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[24]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[25]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[26]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[27]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[28]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[29]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.004" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[30]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[31]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[32]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[33]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+  <testcase name="comprobarEachUse(String, LocalDateTime, LocalDateTime, Double, String)[34]" classname="iso2.testing.p1.CalculadoraAparcamientoEachUseTest" time="0.003" />
+</testsuite>

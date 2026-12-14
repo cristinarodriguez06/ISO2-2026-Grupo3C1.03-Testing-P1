@@ -1,5 +1,5 @@
 
-package iso2.testing.p1;
+package iso2.testing.p1.dominio;
 
 import java.time.Duration;
 import java.time.LocalDateTime;
