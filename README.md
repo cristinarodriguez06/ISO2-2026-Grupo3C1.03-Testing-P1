@@ -37,7 +37,7 @@ Aplicación Java que calcula el coste total de una estancia en un aparcamiento a
 
 ## Ejecución
 
-`java -cp target/classes iso2.testing.p1.App`
+`java -cp target/classes iso2.testing.p1.presentacion.App`
 
 ## Integrantes de la pareja de implementación
 
